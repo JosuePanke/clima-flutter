@@ -13,7 +13,6 @@ class ClimaServicio {
     );
 
     if (response.statusCode == 200) {
-      //verificar si todo esta OK
       final data = jsonDecode(response.body);
       return data['main']['temp'].toDouble();
     } else {
